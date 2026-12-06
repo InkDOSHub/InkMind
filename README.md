@@ -1,3 +1,5 @@
+> **Archived (2026-12-06).** InkMind is retired and no longer part of the InkDOS Hub. This repository is kept read-only for history.
+
 <p align="center"><img src=".github/icon.svg" width="96" alt="InkMind icon"></p>
 
 <h1 align="center">InkMind</h1>
